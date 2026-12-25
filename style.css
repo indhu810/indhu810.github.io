@@ -61,3 +61,25 @@ footer{text-align:center;padding:26px;background:var(--navy);color:#fff}
 .skill-chip span{line-height:1.25}
 .skill-icon{width:32px;height:32px;min-width:32px;flex:0 0 32px;border-radius:50%;background:var(--burgundy);color:#fff;display:grid;place-items:center;font-size:11px;font-weight:800}
 @media(max-width:640px){.skill-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.skill-chip img{width:28px!important;height:28px!important;max-width:28px!important;max-height:28px!important;min-width:28px;flex-basis:28px}.skill-icon{width:28px;height:28px;min-width:28px;flex-basis:28px}}
+
+/* Shields-style skills (dark, like reference screenshot) */
+.skills-dark{background:#0d1117;color:#fff}
+.section-title.light{color:#fff}
+.skills-dark .skill-group{text-align:center;max-width:1050px}
+.skills-dark .skill-group h3{color:#fff;font-size:1.35rem;margin:30px 0 16px}
+.shield-row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.shield{display:inline-block;line-height:0;transition:transform .15s}
+.shield:hover{transform:translateY(-2px)}
+.shield img{height:32px;width:auto;display:block}
+/* Certificate cards: full image visible, no empty text-only look */
+.cert-grid{align-items:start}
+.cert-card{padding:16px}
+.cert-img{width:100%;height:260px;object-fit:contain;background:#fff;border-radius:10px;display:block;margin:0 0 14px}
+.cert-banner{height:120px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;font-size:1.5rem;letter-spacing:1px;text-align:center;padding:12px;margin-bottom:14px}
+.ced-banner{background:linear-gradient(135deg,#123a6d,#1d5fa8)}
+.html-banner{background:linear-gradient(135deg,#e34c26,#f06529)}
+.fs-banner{background:linear-gradient(135deg,#7b1e3b,#a4133c)}
+.figma-banner{background:linear-gradient(135deg,#1e1e1e,#0acf83)}
+.adobe-banner{background:linear-gradient(135deg,#330000,#ff9a00)}
+.firewall-banner{background:linear-gradient(135deg,#0f2a43,#c0392b);font-size:1.15rem}
+@media(max-width:640px){.shield img{height:28px}.cert-img{height:220px}}
