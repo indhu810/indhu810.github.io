@@ -38,3 +38,15 @@ body{margin:0;font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;ba
 .project.center .btn{margin:6px 4px}
 footer{text-align:center;padding:26px;background:var(--navy);color:#fff}
 @media(max-width:640px){.nav{flex-direction:column}.hero{padding-top:48px}}
+.badge-intro{color:var(--muted);margin:-12px auto 24px}
+.badge-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px;max-width:1150px;margin:0 auto 26px}
+.badge-card{background:#fff;border:1px solid var(--line);border-top:5px solid var(--burgundy);border-radius:16px;padding:20px;text-align:center;box-shadow:0 6px 24px rgba(18,58,109,.08)}
+.badge-card img{width:140px;height:140px;object-fit:contain;display:block;margin:0 auto 12px;border-radius:12px}
+.badge-card img.round{border-radius:50%}
+.badge-card h3{color:var(--navy);margin:6px 0 4px;font-size:1.05rem}
+.badge-card p{color:var(--muted);margin:0 0 10px;font-size:.92rem}
+.badge-card a{color:#1456c8;font-weight:700;text-decoration:none}
+.badge-icon{width:140px;height:140px;margin:0 auto 12px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:2rem;font-weight:900;letter-spacing:1px}
+.badge-icon.ced{background:linear-gradient(135deg,#123a6d,#1d5fa8)}
+.badge-icon.html{background:linear-gradient(135deg,#e34c26,#f06529)}
+.badge-icon.fs{background:linear-gradient(135deg,#7b1e3b,#a4133c)}
