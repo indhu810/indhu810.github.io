@@ -19,5 +19,6 @@ HTML, CSS, JavaScript — responsive, no framework, hosted free on GitHub Pages.
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/indhu-k-278530346
 - GitHub: https://github.com/indhu810
+- Portfolio: https://indhu810.github.io/
 - AWS Builder Center: https://builder.aws.com/community/@indhucloud10/
 - Email: indhu8k@gmail.com
